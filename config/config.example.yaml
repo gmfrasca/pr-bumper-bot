@@ -1,0 +1,5 @@
+bumpbot:
+  repositories:
+    - gmfrasca/pr-bumper-bot
+  authors:
+    - gmfrasca
